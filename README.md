@@ -1,7 +1,9 @@
 ## Hi, I'm Mirjam
 
 This is the profile where I showcase my budding data analytics skills.
+
 I find the field a fascinating middle space between philosophy and hard science.
+
 I can be reached on LinkedIn.
 <!--
 **mirjamproos/mirjamproos** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
